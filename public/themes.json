@@ -1,0 +1,157 @@
+[
+  {
+    "key": "tree",
+    "name": "Tree",
+    "wallpaper": "application1.png",
+    "colors": {
+      "accent": "#22c55e",
+      "bg": "#0e1724",
+      "panel": "#121c2a",
+      "border": "#1f2b3a",
+      "text": "#e8f4fb",
+      "mutedFg": "#a8c5d8",
+      "link": "#77d0ff",
+      "counterFg": "#000000"
+    }
+  },
+  {
+    "key": "bunnies",
+    "name": "Bunnies",
+    "wallpaper": "application3.jpg",
+    "colors": {
+      "accent": "#f97316",
+      "bg": "#0a1120",
+      "panel": "#0f192f",
+      "border": "#1a2a4d",
+      "text": "#eaf1ff",
+      "mutedFg": "#b6c7ea",
+      "link": "#a8c6ff"
+    }
+  },
+  {
+    "key": "space",
+    "name": "Space",
+    "wallpaper": "application2.jpg",
+    "colors": {
+      "accent": "#6366f1",
+      "bg": "#0f172a",
+      "panel": "#1e293b",
+      "border": "#334155",
+      "text": "#f1f5f9",
+      "mutedFg": "#94a3b8",
+      "link": "#60a5fa"
+    }
+  },
+  {
+    "key": "sunset",
+    "name": "Sunset",
+    "wallpaper": "application4.jpg",
+    "colors": {
+      "accent": "#ff48be",
+      "bg": "#151325",
+      "panel": "#1c1a35",
+      "border": "#2a285a",
+      "text": "#fbf4ff",
+      "mutedFg": "#d5b9ff",
+      "link": "#3fe0ff"
+    }
+  },
+  {
+    "key": "beach",
+    "name": "Beach",
+    "wallpaper": "application5.png",
+    "colors": {
+      "accent": "#2fd3c7",
+      "bg": "#0f1c2a",
+      "panel": "#0f2130",
+      "border": "#1c3b52",
+      "text": "#f2fbff",
+      "mutedFg": "#bfe9ff",
+      "link": "#89deff"
+    }
+  },
+  {
+    "key": "nightsky",
+    "name": "Night Sky",
+    "wallpaper": "application6.jpg",
+    "colors": {
+      "accent": "#ffcc66",
+      "bg": "#0b0f1f",
+      "panel": "#101831",
+      "border": "#1b2a54",
+      "text": "#eef2ff",
+      "mutedFg": "#c7cff1",
+      "link": "#a7b8ff"
+    }
+  },
+  {
+    "key": "warhorse",
+    "name": "Warhorse",
+    "wallpaper": "application7.jpg",
+    "colors": {
+      "accent": "#ff6a2e",
+      "bg": "#0f1215",
+      "panel": "#151a20",
+      "border": "#232a33",
+      "text": "#f1f4f7",
+      "mutedFg": "#c9d0d8",
+      "link": "#9ec3ff"
+    }
+  },
+  {
+    "key": "doom",
+    "name": "Doom",
+    "wallpaper": "application8.jpg",
+    "colors": {
+      "accent": "#ff3a2e",
+      "bg": "#140606",
+      "panel": "#1a0b0b",
+      "border": "#311212",
+      "text": "#ffeceb",
+      "mutedFg": "#ffb1a8",
+      "link": "#ff9b6b"
+    }
+  },
+  {
+    "key": "moonlit",
+    "name": "Moonlit Mountains",
+    "wallpaper": "application9.png",
+    "colors": {
+      "accent": "#8ab4f8",
+      "bg": "#0a0d1a",
+      "panel": "#121828",
+      "border": "#1c2438",
+      "text": "#e2e8f0",
+      "mutedFg": "#94a3b8",
+      "link": "#60a5fa"
+    }
+  },
+  {
+    "key": "stardew-night",
+    "name": "Stardew Night",
+    "wallpaper": "application10.jpg",
+    "colors": {
+      "accent": "#ffb347",
+      "bg": "#1a1030",
+      "panel": "#25143d",
+      "border": "#3a2061",
+      "text": "#f9f7ff",
+      "mutedFg": "#d1b3ff",
+      "link": "#ffdd77"
+    }
+  },
+  {
+    "key": "stardew-day",
+    "name": "Stardew Day",
+    "wallpaper": "application11.jpg",
+    "colors": {
+      "accent": "#38bdf8",
+      "bg": "#cbeefd",
+      "panel": "#e0f7ff",
+      "border": "#94d2eb",
+      "text": "#1e293b",
+      "mutedFg": "#475569",
+      "link": "#0284c7"
+    }
+  }
+]
